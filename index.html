@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Ruba ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ min-height:100vh;
+ font-family:'Cairo',sans-serif;
+ color:white;
+ text-align:center;
+ background:radial-gradient(circle at top,#59366f,#211936 55%,#100d20);
+ overflow-x:hidden;
+}
+.stars{
+ position:fixed;inset:0;pointer-events:none;
+ background-image:
+ radial-gradient(2px 2px at 20% 30%,white,transparent),
+ radial-gradient(2px 2px at 70% 20%,#ffc6e5,transparent),
+ radial-gradient(2px 2px at 40% 80%,white,transparent),
+ radial-gradient(2px 2px at 90% 65%,#fff,transparent);
+ background-size:180px 180px;
+ animation:twinkle 4s infinite alternate;
+}
+@keyframes twinkle{from{opacity:.3}to{opacity:1}}
+
+.container{
+ position:relative;z-index:2;
+ width:90%;max-width:500px;
+ margin:auto;padding:70px 10px 50px;
+}
+h1{font-size:30px;margin-bottom:10px}
+.script{
+ font-family:'Great Vibes',cursive;
+ font-size:45px;color:#ffb9df;
+}
+.subtitle{color:#e7d5ef;font-size:14px;line-height:2}
+
+.heart{
+ font-size:100px;
+ margin:35px 0;
+ display:inline-block;
+ cursor:pointer;
+ animation:beat 1.2s infinite;
+ filter:drop-shadow(0 0 25px #ff62bb);
+}
+@keyframes beat{
+ 0%,100%{transform:scale(1)}
+ 50%{transform:scale(1.17)}
+}
+
+button{
+ border:1px solid #ffb5dd;
+ background:linear-gradient(135deg,#f16bb5,#9661cb);
+ color:white;padding:14px 27px;
+ border-radius:40px;
+ font-family:'Cairo';
+ font-weight:bold;font-size:15px;
+ cursor:pointer;
+ box-shadow:0 0 25px #d95ca766;
+ margin:12px;
+}
+button:active{transform:scale(.96)}
+
+.panel{
+ display:none;
+ margin-top:30px;
+ padding:25px 20px;
+ border:1px solid #ffffff35;
+ border-radius:25px;
+ background:#ffffff12;
+ backdrop-filter:blur(12px);
+ box-shadow:0 10px 40px #0003;
+ animation:appear 1s;
+}
+@keyframes appear{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.message{
+ line-height:2.4;
+ font-size:15px;
+ color:#fff0f8;
+ white-space:pre-line;
+}
+.small-heart{
+ position:fixed;
+ bottom:-30px;
+ animation:float 7s linear forwards;
+ pointer-events:none;
+ z-index:5;
+}
+@keyframes float{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+.hidden{display:none}
+.final{
+ color:#ffc1e5;
+ font-size:24px;
+ font-weight:900;
+ margin:20px 0;
+}
+</style>
+</head>
+
+<body>
+<div class="stars"></div>
+
+<div class="container">
+
+<div class="script">For My Ruba ❤️</div>
+
+<h1>في شي بدي قلك ياه...</h1>
+
+<p class="subtitle">
+بعرف إنك زعلانة مني، وبعرف إنو يمكن الكلام ما بكفي...
+بس عطيني دقيقة من قلبك 🥺
+</p>
+
+<div class="heart" onclick="openHeart()">❤️</div>
+
+<p class="subtitle">اكبسي على قلبي يا رُبى</p>
+
+<button onclick="openHeart()">افتحي قلبي ❤️</button>
+
+<div class="panel" id="first">
+<h2>رُبى حبيبتي...</h2>
+<p class="message">
+ما بدي يمرق هالنهار وإنتِ زعلانة مني.
+
+يمكن غلطت، ويمكن قصّرت بحقك،
+ويمكن ما عرفت كيف وصّلّك شو بقلبي...
+
+بس في شغلة وحدة بدي تعرفيها:
+زعلِك مش شي بسيط بالنسبة إلي.
+</p>
+<button onclick="showSecond()">في شي كمان بدي قلك ياه 🥺</button>
+</div>
+
+<div class="panel" id="second">
+<h2>من قلبي لقلبك 💗</h2>
+<p class="message">
+رُبى...
+
+أنا ما بدي كون شخص بيزعلك
+وبعدين يتصرف كأنو ما صار شي.
+
+بدي كون الشخص اللي بتحسي معه بالأمان،
+واللي بيسمعك حتى لو ما عرفتي تعبّري،
+واللي بيحاول يفهمك بدل ما يزيد زعلك.
+
+ما بوعدك إني كون إنسان ما بيغلط،
+بس بوعدك إني حاول اتعلم من غلطاتي
+وما استهين بمشاعرك أبداً.
+
+إنتِ مش شخص عادي بحياتي،
+وما بدي أخسر ضحكتك بسبب تصرف مني.
+</p>
+<button onclick="showThird()">بعد في مفاجأة إلك 🎁</button>
+</div>
+
+<div class="panel" id="third">
+<div style="font-size:65px">💗</div>
+<h2>عندي طلب صغير...</h2>
+<p class="message">
+إذا قلبك بعده شايللي مطرح،
+وإذا بعدك مستعدة تعطيني فرصة،
+خلينا نترك الزعل ونتعلم من اللي صار.
+
+مش لأنو الزعل مش مهم،
+بالعكس... لأنك إنتِ مهمة عندي.
+</p>
+
+<button onclick="forgive()">كبسي هون يا رُبى ❤️</button>
+
+<div id="ending" class="hidden">
+<div class="final">بحبــــك يا رُبى ❤️</div>
+<p class="message">
+ولو شو ما صار يا قلبي ما رح اسمح لشي انو يفرقنا.
+
+إنتِ حبيبتي، وقطعة من قلبي،
+وكل اللي بتمناه شوفك مبسوطة.
+
+سامحيني يا قلبي ...
+وبوعدك إنو كل شي يكون أحلى وما زعلك مرة تانية. ❤️
+</p>
+<div class="script">Forever Yours ❤️</div>
+</div>
+</div>
+
+</div>
+
+<script>
+function openHeart(){
+ document.getElementById('first').style.display='block';
+ document.getElementById('first').scrollIntoView({behavior:'smooth'});
+ hearts();
+}
+function showSecond(){
+ document.getElementById('second').style.display='block';
+ document.getElementById('second').scrollIntoView({behavior:'smooth'});
+ hearts();
+}
+function showThird(){
+ document.getElementById('third').style.display='block';
+ document.getElementById('third').scrollIntoView({behavior:'smooth'});
+ hearts();
+}
+function forgive(){
+ document.getElementById('ending').classList.remove('hidden');
+ document.getElementById('ending').scrollIntoView({behavior:'smooth'});
+ hearts();
+}
+function hearts(){
+ for(let i=0;i<18;i++){
+  let h=document.createElement('div');
+  h.className='small-heart';
+  h.innerHTML=['❤️','💕','💗','✨','💖'][Math.floor(Math.random()*5)];
+  h.style.left=Math.random()*100+'vw';
+  h.style.fontSize=(15+Math.random()*25)+'px';
+  h.style.animationDuration=(4+Math.random()*4)+'s';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),8000);
+ }
+}
+setInterval(()=>{
+ let h=document.createElement('div');
+ h.className='small-heart';
+ h.innerHTML='💗';
+ h.style.left=Math.random()*100+'vw';
+ h.style.animationDuration='7s';
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),7000);
+},1200);
+</script>
+</body>
+</html>
